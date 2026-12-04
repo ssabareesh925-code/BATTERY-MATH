@@ -1,0 +1,614 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b16">
+    <meta name="description" content="Battery Matrix - Smartphone Battery Consumption Analysis Using Mathematical Models. An Engineering Mathematics Project by Sabarish P.">
+    <title>BATTERY MATRIX | Intelligence Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="#overview" class="brand">
+            <div class="brand-icon">B</div>
+            <div>
+                <strong>BATTERY<span>MATRIX</span></strong>
+                <small>ENERGY INTELLIGENCE</small>
+            </div>
+        </a>
+
+        <div class="nav-heading">WORKSPACE</div>
+
+        <nav class="navigation">
+            <a href="#overview" class="nav-link active">◈ Overview</a>
+            <a href="#monitor" class="nav-link">⌁ Battery Monitor</a>
+            <a href="#matrix" class="nav-link">▦ Matrix Engine</a>
+            <a href="#analytics" class="nav-link">◉ App Analytics</a>
+            <a href="#prediction" class="nav-link">⌖ Prediction</a>
+            <a href="#simulation" class="nav-link">▷ Simulation</a>
+        </nav>
+
+        <div class="nav-heading">INFORMATION</div>
+
+        <nav class="navigation">
+            <a href="#methodology" class="nav-link">⌘ Methodology</a>
+            <a href="#about" class="nav-link">ⓘ About Project</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="system-status">
+                <span class="status-dot"></span>
+                SYSTEM READY
+                <small>Calculation environment</small>
+            </div>
+
+            <div class="developer">
+                <span>DEVELOPED BY</span>
+                <strong>SABARISH P</strong>
+                <small>B.TECH INFORMATION TECHNOLOGY</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <div class="breadcrumb">
+                Workspace / <strong>Overview</strong>
+            </div>
+
+            <div class="topbar-right">
+                <span class="live-indicator"></span>
+                OPERATIONAL
+                <div class="profile">SP</div>
+            </div>
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section class="hero" id="overview">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span></span>
+                    SMARTPHONE ENERGY ANALYTICS
+                </div>
+
+                <h1>
+                    Understand Power.<br>
+                    <span>Optimise Battery.</span>
+                </h1>
+
+                <p>
+                    Transform battery consumption data into intelligent
+                    energy insights using mathematical models, matrix
+                    operations and computational analysis.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#monitor" class="btn-primary">Explore Monitor ↗</a>
+                    <a href="#matrix" class="btn-secondary">View Matrix ▦</a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="orb orb-one"></div>
+                <div class="orb orb-two"></div>
+
+                <div class="battery-illustration">
+                    <div class="battery-cap"></div>
+                    <div class="battery-body">
+                        <div class="battery-fill"></div>
+                        <div class="battery-symbol">ϟ</div>
+                    </div>
+                    <div class="battery-label">ENERGY CORE</div>
+                </div>
+
+                <div class="floating-stat stat-one">
+                    <small>POWER STATUS</small>
+                    <strong>OPTIMISED</strong>
+                </div>
+
+                <div class="floating-stat stat-two">
+                    <small>ANALYSIS MODE</small>
+                    <strong>MATRIX ENGINE</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- OVERVIEW STATISTICS -->
+        <section class="section" id="statistics">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">BM / 001 — ENERGY ANALYTICS</span>
+                    <h2>Battery Overview</h2>
+                    <p>Current battery consumption analysis.</p>
+                </div>
+                <span class="section-badge">LIVE SIMULATION</span>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>INITIAL BATTERY</span>
+                        <span>◈</span>
+                    </div>
+                    <h3 id="initialStat">100%</h3>
+                    <p>Starting battery level</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>BATTERY USED</span>
+                        <span>⌁</span>
+                    </div>
+                    <h3 id="usedStat">25%</h3>
+                    <p>Total estimated consumption</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>REMAINING POWER</span>
+                        <span>▦</span>
+                    </div>
+                    <h3 id="remainingStat">75%</h3>
+                    <p>Available battery percentage</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>ESTIMATED LIFE</span>
+                        <span>◷</span>
+                    </div>
+                    <h3 id="lifeStat">15 H</h3>
+                    <p>Estimated remaining duration</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BATTERY INPUT -->
+        <section class="section" id="monitor">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">INPUT MODULE</span>
+                    <h2>Battery Monitor</h2>
+                    <p>Configure battery parameters for mathematical analysis.</p>
+                </div>
+            </div>
+
+            <div class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <span class="mini-label">01 / INPUT CONFIGURATION</span>
+                        <h3>Battery Consumption Parameters</h3>
+                    </div>
+
+                    <button class="btn-outline" id="sampleBtn" type="button">
+                        ↻ Load Sample Data
+                    </button>
+                </div>
+
+                <div class="input-grid">
+
+                    <div class="input-group">
+                        <label for="initialBattery">INITIAL BATTERY (%)</label>
+                        <input type="number" id="initialBattery"
+                               min="0" max="100" value="100">
+                        <small>Starting battery percentage</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="consumptionRate">CONSUMPTION RATE (% / HOUR)</label>
+                        <input type="number" id="consumptionRate"
+                               min="0.1" max="100" step="0.1" value="5">
+                        <small>Battery percentage consumed per hour</small>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="usageTime">USAGE DURATION (HOURS)</label>
+                        <input type="number" id="usageTime"
+                               min="0" max="1000" step="0.5" value="5">
+                        <small>Total smartphone usage duration</small>
+                    </div>
+
+                </div>
+
+                <button class="btn-primary calculate-btn"
+                        id="calculateBtn" type="button">
+                    Analyse Battery ↗
+                </button>
+
+                <p class="input-note">
+                    * Enter valid values between the specified limits.
+                    This is a mathematical simulation, not a live phone battery reading.
+                </p>
+
+                <div id="inputMessage" class="message" aria-live="polite"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BATTERY DISTRIBUTION -->
+        <section class="section" id="analytics">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">VISUAL MONITORING</span>
+                    <h2>Battery Distribution</h2>
+                    <p>Visual representation of energy consumption.</p>
+                </div>
+            </div>
+
+            <div class="analytics-grid">
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="mini-label">ENERGY DISTRIBUTION</span>
+                            <h3>Battery Status</h3>
+                        </div>
+                    </div>
+
+                    <div class="battery-progress-area">
+                        <div class="progress-circle" id="batteryCircle">
+                            <div class="progress-inner">
+                                <strong id="batteryPercent">75%</strong>
+                                <small>REMAINING</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="legend">
+                        <div><span class="legend-dot green"></span> Remaining Battery</div>
+                        <div><span class="legend-dot purple"></span> Consumed Battery</div>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="mini-label">CONSUMPTION BREAKDOWN</span>
+                            <h3>Energy Metrics</h3>
+                        </div>
+                    </div>
+
+                    <div class="metric-list">
+                        <div class="metric-item">
+                            <span>Initial battery</span>
+                            <strong id="metricInitial">100%</strong>
+                        </div>
+
+                        <div class="metric-item">
+                            <span>Total consumed</span>
+                            <strong id="metricUsed">25%</strong>
+                        </div>
+
+                        <div class="metric-item">
+                            <span>Remaining battery</span>
+                            <strong id="metricRemaining">75%</strong>
+                        </div>
+
+                        <div class="metric-item">
+                            <span>Consumption rate</span>
+                            <strong id="metricRate">5% / hr</strong>
+                        </div>
+
+                        <div class="metric-item">
+                            <span>Usage duration</span>
+                            <strong id="metricTime">5 hours</strong>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MATRIX ENGINE -->
+        <section class="section" id="matrix">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">MATHEMATICAL ENGINE</span>
+                    <h2>Battery Matrix</h2>
+                    <p>Representing energy consumption through matrix operations.</p>
+                </div>
+                <span class="section-badge">MATRIX MODEL</span>
+            </div>
+
+            <div class="matrix-grid">
+
+                <div class="panel">
+                    <span class="mini-label">INPUT MATRIX</span>
+                    <h3>Battery Data Matrix B</h3>
+                    <p class="panel-description">Battery parameters used in the calculation.</p>
+
+                    <div class="matrix-display">
+                        <span class="matrix-symbol">B =</span>
+                        <div class="matrix-brackets">
+                            <span id="matrixInitial">100</span>
+                            <span id="matrixRate">5</span>
+                            <span id="matrixTime">5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <span class="mini-label">OUTPUT MATRIX</span>
+                    <h3>Result Matrix R</h3>
+                    <p class="panel-description">Calculated battery consumption values.</p>
+
+                    <div class="matrix-display">
+                        <span class="matrix-symbol">R =</span>
+                        <div class="matrix-brackets">
+                            <span id="matrixConsumed">25</span>
+                            <span id="matrixRemaining">75</span>
+                            <span id="matrixLife">15</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="formula-panel">
+                <span class="mini-label">MATHEMATICAL MODEL</span>
+
+                <div class="formula">
+                    C = R × T
+                </div>
+
+                <div class="formula">
+                    B = I − C
+                </div>
+
+                <div class="formula">
+                    L = B / R
+                </div>
+
+                <p>
+                    C = Battery consumed · R = Consumption rate ·
+                    T = Usage time · I = Initial battery ·
+                    B = Remaining battery · L = Estimated remaining life
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- PREDICTION -->
+        <section class="section" id="prediction">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">INTELLIGENT PREDICTION</span>
+                    <h2>Battery Life Prediction</h2>
+                    <p>Estimate the remaining battery duration using mathematical calculations.</p>
+                </div>
+            </div>
+
+            <div class="prediction-panel">
+                <div>
+                    <span class="mini-label">ESTIMATED REMAINING DURATION</span>
+                    <h3 id="predictionValue">15.00 <span>HOURS</span></h3>
+                    <p id="predictionText">
+                        Based on the current consumption rate.
+                    </p>
+                </div>
+
+                <div class="prediction-icon">◷</div>
+            </div>
+
+        </section>
+
+
+        <!-- SIMULATION -->
+        <section class="section" id="simulation">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">COMPUTATIONAL SIMULATION</span>
+                    <h2>Battery Simulation</h2>
+                    <p>Observe the mathematical battery depletion model.</p>
+                </div>
+                <span class="section-badge">SIMULATION LAB</span>
+            </div>
+
+            <div class="panel simulation-panel">
+
+                <div class="simulation-top">
+                    <div>
+                        <span class="mini-label">ENERGY DEPLETION MODEL</span>
+                        <h3>Battery Timeline</h3>
+                    </div>
+                    <span id="simulationStatus" class="simulation-status">
+                        STANDBY
+                    </span>
+                </div>
+
+                <div class="simulation-battery">
+                    <div class="simulation-fill" id="simulationFill"></div>
+                </div>
+
+                <div class="simulation-info">
+                    <strong id="simulationPercent">100%</strong>
+                    <span id="simulationTime">0.0 HOURS</span>
+                </div>
+
+                <div class="simulation-controls">
+                    <button class="btn-primary" id="runSimulation" type="button">
+                        ▶ Run Simulation
+                    </button>
+
+                    <button class="btn-outline" id="stopSimulation" type="button">
+                        Ⅱ Stop
+                    </button>
+
+                    <button class="btn-outline" id="resetSimulation" type="button">
+                        ↻ Reset
+                    </button>
+                </div>
+
+                <p class="input-note">
+                    Run the simulation to observe the theoretical battery depletion process.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- METHODOLOGY -->
+        <section class="section" id="methodology">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">MATHEMATICAL FOUNDATION</span>
+                    <h2>Methodology</h2>
+                    <p>The mathematical principles behind battery analysis.</p>
+                </div>
+            </div>
+
+            <div class="method-grid">
+
+                <div class="method-card">
+                    <span>01</span>
+                    <h3>Data Representation</h3>
+                    <p>
+                        Initial battery level, consumption rate and usage
+                        duration are represented using a mathematical data matrix.
+                    </p>
+                </div>
+
+                <div class="method-card">
+                    <span>02</span>
+                    <h3>Consumption Calculation</h3>
+                    <p>
+                        Total battery consumption is calculated by multiplying
+                        the consumption rate by the usage duration.
+                    </p>
+                </div>
+
+                <div class="method-card">
+                    <span>03</span>
+                    <h3>Remaining Battery</h3>
+                    <p>
+                        The consumed battery percentage is subtracted from
+                        the initial battery percentage to find the remaining power.
+                    </p>
+                </div>
+
+                <div class="method-card">
+                    <span>04</span>
+                    <h3>Life Prediction</h3>
+                    <p>
+                        Remaining battery life is estimated using the
+                        remaining percentage and average consumption rate.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+
+            <div class="about-panel">
+                <div class="about-content">
+                    <span class="section-tag">ABOUT THE PROJECT</span>
+                    <h2>Mathematics.<br><span>Applied to Energy.</span></h2>
+
+                    <p>
+                        Battery Matrix is an Engineering Mathematics project
+                        demonstrating how mathematical models and matrix
+                        representation can be used to analyse smartphone
+                        battery consumption and estimate remaining battery life.
+                    </p>
+                </div>
+
+                <div class="about-details">
+
+                    <div>
+                        <span>PROJECT</span>
+                        <strong>Battery Consumption Analysis in Smartphones</strong>
+                    </div>
+
+                    <div>
+                        <span>DEVELOPED BY</span>
+                        <strong>Sabarish P</strong>
+                    </div>
+
+                    <div>
+                        <span>DEPARTMENT</span>
+                        <strong>Information Technology</strong>
+                    </div>
+
+                    <div>
+                        <span>INSTITUTION</span>
+                        <strong>Nehru Institute of Technology</strong>
+                    </div>
+
+                    <div>
+                        <span>TECHNOLOGY</span>
+                        <strong>HTML · CSS · JavaScript</strong>
+                    </div>
+
+                    <div>
+                        <span>ACADEMIC YEAR</span>
+                        <strong>2026 – 2027</strong>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <a href="#overview" class="footer-brand">BATTERY.MATRIX</a>
+            <p>SMARTPHONE ENERGY CONSUMPTION INTELLIGENCE</p>
+            <span>DESIGNED & DEVELOPED BY SABARISH P</span>
+            <small>© 2026 · ENGINEERING MATHEMATICS PROJECT</small>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
